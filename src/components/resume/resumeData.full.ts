@@ -4,7 +4,6 @@ export type EducationEntry = {
   badge?: string;
   major: string;
   degree: string;
-  note?: string;
 };
 
 export type SkillEntry = { name: string; desc: string };
@@ -61,7 +60,6 @@ export const fullResume: FullResumeData = {
       badge: "211院校",
       major: "纺织化学与染整工程",
       degree: "硕士",
-      note: "获得一次国家奖学金",
     },
     {
       range: "2012 - 2016",
@@ -69,7 +67,6 @@ export const fullResume: FullResumeData = {
       badge: "卓越工程师计划",
       major: "轻化工程",
       degree: "本科",
-      note: "获得一次国家奖学金",
     },
   ],
   summary:

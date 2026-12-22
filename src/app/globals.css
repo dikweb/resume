@@ -235,7 +235,6 @@
   white-space: nowrap;
 }
 
-.resume-note,
 .resume-summary,
 .resume-intro,
 .resume-tech {
@@ -321,7 +320,6 @@
   .resume-list li {
     margin-top: 2px;
   }
-  .resume-note,
   .resume-summary,
   .resume-intro,
   .resume-tech {

@@ -90,9 +90,6 @@ export function FullResume() {
                 }
                 right={`${edu.major}（${edu.degree}）`}
               />
-              {edu.note && (
-                <p className="resume-note">重要经历：{edu.note}</p>
-              )}
             </div>
           ))}
         </div>
