@@ -1,9 +1,13 @@
-import Home from "@/components/home";
+import { FullResume } from "@/components/resume/full-resume";
+
+export const metadata = {
+  title: "丁凯 · 简历",
+};
 
 export default function HomePage() {
   return (
-    <div className="bg-muted flex min-h-svh flex-col items-center">
-      <Home />
+    <div className="resume-root min-h-svh">
+      <FullResume />
     </div>
   );
 }

@@ -7,7 +7,7 @@ import { chromium } from "playwright-core";
 const ROOT = new URL("..", import.meta.url).pathname;
 const OUT_DIR = join(ROOT, "out");
 const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
-const PDF_PATH = process.env.PDF_PATH ?? "/pdf/";
+const PDF_PATH = process.env.PDF_PATH ?? "/";
 const OUT_PATH = join(ROOT, process.env.PDF_OUT ?? "resume.pdf");
 
 const MIME = {
