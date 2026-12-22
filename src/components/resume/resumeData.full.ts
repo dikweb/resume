@@ -86,7 +86,7 @@ export const fullResume: FullResumeData = {
     },
     {
       name: "Agent 基础设施与运行治理",
-      desc: "使用 Langfuse、LiteLLM、OpenSandbox 和 Nacos，分别做调用追踪与效果评估、模型接入与限额熔断、隔离执行与产物管理，以及 Prompt、Skill、工具的配置与版本管理；支持 Agent 自进化，根据运行记录与反馈迭代 Prompt、Skill、工具和工作流，变更经 PR、回归评测与人工审核后发布；权限方面覆盖用户与任务级控制、敏感信息脱敏与高风险操作确认。",
+      desc: "使用 Langfuse、LiteLLM、OpenSandbox 和 Nacos，分别做调用追踪与效果评估、模型接入与熔断降级、隔离执行与产物管理，以及 Prompt、Skill、工具的配置与版本管理；支持 Agent 自进化，根据运行记录与反馈迭代 Prompt、Skill、工具和工作流，变更经 PR、回归评测与人工审核后发布；权限方面覆盖用户与任务级控制、敏感信息脱敏与高风险操作确认。",
     },
     {
       name: "后端开发",
